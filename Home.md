@@ -32,6 +32,11 @@
 
   В таком режиме индексация идёт пару часов, размер индекса - около 2 гигабайт.
 
+* ещё быстрее:
+
+  `porcula --books-dir=путь index --without-body --without-cover`
+
+
 * если нужны книги на нескольких языках:
 
   `porcula --books-dir=путь index --lang=ru,en`
